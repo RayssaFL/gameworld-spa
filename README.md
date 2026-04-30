@@ -1,5 +1,6 @@
 # 🎮 GameWorld SPA
 <img src="gameworld/GameWorld.png"/>
+
 ## 📌 Sobre o projeto
 
 Este projeto consiste em uma **Single Page Application (SPA)** desenvolvida com React utilizando Vite.
