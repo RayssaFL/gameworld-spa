@@ -107,6 +107,6 @@ Este projeto foi desenvolvido como atividade prática com foco em conceitos fund
 
 ---
 
-## 👩‍💻 Autor(a)
+## 👩‍💻 Autora
 
 Rayssa Fialho
